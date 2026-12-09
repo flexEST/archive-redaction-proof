@@ -1,0 +1,9 @@
+{
+  "allow": {
+    "summary.txt": "c8893628101d3e5a2aa07f33a9535e7fd852d7b8631540b16f16f00f06b79480",
+    "images/card.txt": "6c01ca29ca9a35fbdb8d14bac95c0e468a5768b973b111ae65f36a9b105f116d"
+  },
+  "remove": {
+    "source-note.txt": "287f627ff9267995d7a5672743b271b269e66bd27b938307f9a97d964fb7f93d"
+  }
+}
